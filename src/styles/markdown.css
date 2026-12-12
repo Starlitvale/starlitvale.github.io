@@ -1,5 +1,13 @@
 @reference "tailwindcss";
 
+.markdown-content {
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+
+  :where(h1, h2, h3, h4, h5, h6) {
+    font-family: var(--font-sans);
+  }
+}
+
 .custom-md {
   h1 {
     @apply text-3xl;
